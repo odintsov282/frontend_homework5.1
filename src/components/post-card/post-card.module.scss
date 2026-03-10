@@ -1,0 +1,31 @@
+.home {
+	text-decoration: none;
+	padding: 1%;
+}
+.comments_title {
+	padding: 0px 40px;
+}
+.card{
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+	gap: 8px;
+	border-radius: 8px;
+	border: 1px solid #eee;
+	max-width: calc((100% - 24px) / 4);
+	text-decoration: none;
+	color: #1f1f1f;
+	cursor:pointer;
+	.title{
+		font-family: sans-serif;
+		font-size: 16px;
+		font-weight: bolder;	
+
+	}
+	.body{
+		font-family: sans-serif;
+		font-size: 12px;
+		opacity: .6;
+	}
+}
+
